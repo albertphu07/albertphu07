@@ -24,20 +24,20 @@
   🤖 I build Discord bots & automation tools <br>
   🛠️ Currently working on improving my projects and learning more backend stuff <br>
   <br>
-  📫 Reach me: (add your email or leave blank)
+  📫 Reach me: albertphu3@gmail.com
 </p>
 
 <hr>
 
-<h2 align="center">🔥 Tech & Tools 🔥</h2>
+<h2 align="center">🔥 Programming Languages Fluent In & Tools I Use 🔥</h2>
 
 <p align="center">
   <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
-  <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
   <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></code>
   <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></code>
   <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"></code>
   <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"></code>
+  <code><img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"></code>
 </p>
 
 <hr>
