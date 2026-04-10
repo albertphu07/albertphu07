@@ -75,8 +75,8 @@
 
 <hr>
 
-<h3 align="center">💀 Random Dev Quote</h3>
+<h3 align="center">Random Dev Quote</h3>
 
 <p align="center">
-  "Why does it work now? I didn’t change anything."
+  "We have Two Microsoft Outlooks and neither one is working" (Artemis II Crew)
 </p>
