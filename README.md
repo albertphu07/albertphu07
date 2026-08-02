@@ -16,7 +16,7 @@
 
 <p align="center">
   Hi, I'm Albert 👋 <br>
-  Founder of <b>Nodex</b> & <b>Neo</b> <br>
+  Founder of <b>CorePad Technologies INC</b> & <b>CorePad (github)</b> <br>
   Open-source developer ⚡ <br>
   Building bots, tools, and random projects that somehow work 😅
   <br><br>
