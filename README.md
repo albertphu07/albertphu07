@@ -43,6 +43,7 @@
 <hr>
 
 <h2 align="center">🔥 Certifications and Other Awards</h2>
+<p align="center">
   <code><img height="25" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSyAbHabIDiiZNVdzB-aRT1U-3SkObgT9tGHWMlRKUZIrSh6MLLDox0Dd:https://images.credly.com/images/87e311ec-4438-4701-b4ba-40867159c1e9/twitter_thumb_201604_image.png&s=10"></code>
 
 </p>
