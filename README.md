@@ -43,7 +43,8 @@
 <hr>
 
 <h2 align="center">🔥 Certifications and Other Awards</h2>
-  <code><img height="25" src="https://www.google.com/imgres?q=auto%20cad%20acu%20next%20gen%20cert%20badge&imgurl=https%3A%2F%2Fimages.credly.com%2Fimages%2F87e311ec-4438-4701-b4ba-40867159c1e9%2Ftwitter_thumb_201604_image.png&imgrefurl=https%3A%2F%2Fwww.credly.com%2Forg%2Fautodesk%2Fbadge%2Fautodesk-autocad-certified-user&docid=J5tPhCNgQl0IIM&tbnid=ahBYizshBikOkM&vet=12ahUKEwjS4OzukcyYAxV2mSYFHRgEMLkQnPAOegQIJRAA..i&w=512&h=512&hcb=2&ved=2ahUKEwjS4OzukcyYAxV2mSYFHRgEMLkQnPAOegQIJRAA"></code>
+  <code><img height="25" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSyAbHabIDiiZNVdzB-aRT1U-3SkObgT9tGHWMlRKUZIrSh6MLLDox0Dd:https://images.credly.com/images/87e311ec-4438-4701-b4ba-40867159c1e9/twitter_thumb_201604_image.png&s=10"></code>
+
 </p>
 <hr>
 
